@@ -82,4 +82,4 @@ No Linux dá para chegar aos mesmos clocks sem tocar na VBIOS, pelo overdrive do
 
 ## Monitorar
 
-Para acompanhar uso, clocks, temperatura e consumo da placa no painel do GNOME, veja o [gpu-monitor-gnome](https://github.com/1155dosilicon/gpu-monitor-gnome), que foi testado nesta mesma placa.
+Para acompanhar uso, clocks, temperatura e consumo da placa, veja o [windows-extensions](https://github.com/1155dosilicon/windows-extensions) (Windows) ou o [AeroTop](https://github.com/1155dosilicon/aerotop) (terminal no Linux), ambos testados nesta mesma placa.

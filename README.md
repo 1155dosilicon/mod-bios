@@ -1,5 +1,7 @@
 # VBIOS — GeForce GTX 550 Ti 4 GB (versão chinesa modificada)
 
+> Este repositório reúne VBIOS de duas placas: **GeForce GTX 550 Ti 4 GB** (nesta página) e **AMD Radeon E9173** ([`README-e9173.md`](README-e9173.md)).
+
 Dump da VBIOS de uma **GTX 550 Ti de 4 GB** genérica vendida na China. A NVIDIA nunca lançou uma 550 Ti de 4 GB: são placas GF106 recondicionadas/modificadas. Se a sua é dessas e a BIOS corrompeu (ou você quer comparar), esta ROM pode ajudar.
 
 *English summary below.*
